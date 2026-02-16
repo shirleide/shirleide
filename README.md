@@ -1,28 +1,78 @@
-# Shirleide da Silva | Full Stack Developer | Palestrante | Tech Community Enthusiast 🚀
+<h1 align="center">Oi, eu sou a Shirleide da Silva 👋</h1>
 
-## 👋 Bem-vindo(a) ao meu perfil!
+<h3 align="center">
+Engenheira de Software Full Stack • Criadora de Conteúdo Tech • Mentora</h3>  
+<h3 align="center">+10 anos de atuação em tecnologia (2016 – presente)
+</h3>
 
-🎓 Pós-graduanda em Engenharia de Software  
-💡 Desenvolvedora Full Stack com mais de 8 anos de experiência em aplicações web. Atuo desde 2016 em tecnologia, com vivência desde o estágio até posições como Ponto Focal.  
-🚀 Apaixonada por criar soluções eficientes e escaláveis, com foco em boas práticas, performance e arquitetura limpa.  
-🎯 Expertise em Angular, TypeScript, JavaScript, C# e Java, além de integração com APIs REST e manipulação de dados em banco de dados relacional como Oracle, PL/SQL.  
-🤝 Atuação em projetos de manutenção de sistemas legados e atuando como ponto focal técnica, promovendo sinergia entre equipes e decisões técnicas estratégicas.  
-🎤 Compartilho conhecimento como palestrante, mentora e participante ativa em eventos das comunidades como InspirAda na Computação, PyLadies Recife, Women Techmakers Recife, e mais.  
-🌟 Acredito no poder transformador da tecnologia e da colaboração. Compartilho minha jornada como dev no Instagram [@shirleide.dev](https://www.instagram.com/shirleide.dev/).  
-
----
-
-## 🚀 Tecnologias & Ferramentas
-
-🔹 **Frontend:** Angular, TypeScript, JavaScript, HTML, CSS
-🔹 **Backend:** C# (.NET), Java, Node.js  
-🔹 **Bancos de Dados:** SQL (Oracle, SQL Server) NoSQL (MongoDB)  
-🔹 **Infra & DevOps:** Docker e Kubernetes (aprendendo), AWS, Microsoft Azure  
+<p align="center">
+💻
+</p>
 
 ---
 
-## 📫 Entre em contato
+## 🚀 Sobre mim
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shirleide/)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shirleide)  
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shirleide.dev/)  
+Sou Engenheira de Software Full Stack com mais de 10 anos de experiência em aplicações web, APIs e sistemas corporativos.
+
+Atualmente cursando a pós em Engenharia de Dados, com Python, SQL e Databricks, unindo desenvolvimento, dados e visão de negócio.
+
+Também atuo como criadora de conteúdo tech e mentora, ajudando pessoas a entrarem e evoluírem na área de tecnologia.
+
+---
+
+## 🎓 Formação
+
+- ✅ Pós-Graduação em Engenharia de Software (concluída)  
+- 📊 Pós-Graduação em Engenharia de Dados (em andamento)  
+- 🎓 Graduação em Análise e Desenvolvimento de Sistemas  
+
+---
+
+## 💻 Skills / Tech Stack
+
+### Frontend
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Backend
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Dados & Engenharia de Dados
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+### Outros
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 📚 Learning Now
+
+- Engenharia de Dados na prática  
+- Python aplicado a pipelines de dados  
+- Databricks & Spark  
+- Arquitetura de Dados  
+- Cloud + Data Patterns  
+- ETL • ELT • Modelagem Analítica
+
+---
+
+## 📌 Links importantes
+
+- 💼 LinkedIn: https://www.linkedin.com/in/shirleide 
+- 📸 Instagram Tech: https://instagram.com/shirleide.dev  
+- 🌐 Portfólio: https://shirleide.dev  
+
+---
+
+✨ Sempre construindo. Sempre evoluindo.  
+🚀 Tech • Dados • Disciplina • Constância
