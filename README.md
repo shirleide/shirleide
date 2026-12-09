@@ -1,78 +1,57 @@
-<h1 align="center">Oi, eu sou a Shirleide da Silva 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Engenheira de Software Full Stack • Criadora de Conteúdo Tech • Mentora</h3>  
-<h3 align="center">+10 anos de atuação em tecnologia (2016 – presente)
-</h3>
+# Shirleide da Silva
 
-<p align="center">
-💻
-</p>
+**Engenheira de Software Full Stack | Arquitetura Full Cycle | IA aplicada à Engenharia**
 
----
+Tecnologia na prática, da decisão à produção.
 
-## 🚀 Sobre mim
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shirleide/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40shirleide.dev-A855F7?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shirleide.dev/)
+[![Site](https://img.shields.io/badge/Site-shirleide.dev-3B1363?style=flat-square)](https://shirleide.dev/)
+[![Linktree](https://img.shields.io/badge/Links-Linktree-43E660?style=flat-square&logo=linktree&logoColor=black)](https://linktr.ee/Shirleide)
 
-Sou Engenheira de Software Full Stack com mais de 10 anos de experiência em aplicações web, APIs e sistemas corporativos.
+</div>
 
-Atualmente cursando a pós em Engenharia de Dados, com Python, SQL e Databricks, unindo desenvolvimento, dados e visão de negócio.
+## Sobre mim
 
-Também atuo como criadora de conteúdo tech e mentora, ajudando pessoas a entrarem e evoluírem na área de tecnologia.
+Sou **Shirleide da Silva**, engenheira de software com mais de 10 anos de atuação em tecnologia, experiência em desenvolvimento full stack, APIs, integrações e sistemas corporativos.
 
----
+Meu foco é conectar **desenvolvimento, arquitetura, qualidade, DevOps e Inteligência Artificial** ao ciclo completo de vida do software: do entendimento do problema às decisões de arquitetura, testes, implantação e evolução.
 
-## 🎓 Formação
+Também compartilho conhecimento por meio de conteúdo técnico, palestras, workshops, comunidades e mentoria. Acredito no uso de IA como apoio à engenharia — com contexto, especificação, validação e pensamento crítico.
 
-- ✅ Pós-Graduação em Engenharia de Software (concluída)  
-- 📊 Pós-Graduação em Engenharia de Dados (em andamento)  
-- 🎓 Graduação em Análise e Desenvolvimento de Sistemas  
+## Tecnologias e áreas de atuação
 
----
+- **Backend:** Java, Spring Boot, C#/.NET, Node.js, APIs e integrações
+- **Frontend:** Angular, TypeScript, JavaScript, React, HTML e CSS
+- **Dados:** SQL, Oracle, SQL Server, MongoDB, Python e Databricks
+- **Engenharia e operação:** Git, Docker, CI/CD, testes, observabilidade, AWS e Azure
+- **Arquitetura:** System Design, arquitetura de software, contratos, ADRs, arquitetura Full Cycle
+- **IA aplicada:** copilotos, agentes, engenharia de contexto e Spec-Driven Development
 
-## 💻 Skills / Tech Stack
+## Formação
 
-### Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- Graduação em **Análise e Desenvolvimento de Sistemas**
+- Pós-graduação em **Engenharia de Software** — concluída
+- Pós-graduação em **Engenharia de Dados** — concluída
+- **MBA em Arquitetura Full Cycle com IA** — em andamento
 
-### Backend
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+## O que compartilho
 
-### Dados & Engenharia de Dados
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+- Engenharia de Software e decisões técnicas
+- Arquitetura Full Cycle e System Design
+- Inteligência Artificial aplicada ao desenvolvimento
+- DevOps, CI/CD e qualidade de software
+- Dados, carreira tech e comunidades
 
-### Outros
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## Conecte-se
 
----
-
-## 📚 Learning Now
-
-- Engenharia de Dados na prática  
-- Python aplicado a pipelines de dados  
-- Databricks & Spark  
-- Arquitetura de Dados  
-- Cloud + Data Patterns  
-- ETL • ELT • Modelagem Analítica
+- **Portfólio e conteúdo:** [shirleide.dev](https://shirleide.dev/)
+- **LinkedIn:** [Shirleide da Silva](https://www.linkedin.com/in/shirleide/)
+- **Instagram:** [@shirleide.dev](https://www.instagram.com/shirleide.dev/)
+- **Central de links:** [linktr.ee/Shirleide](https://linktr.ee/Shirleide)
 
 ---
 
-## 📌 Links importantes
-
-- 💼 LinkedIn: https://www.linkedin.com/in/shirleide 
-- 📸 Instagram Tech: https://instagram.com/shirleide.dev  
-- 🌐 Portfólio: https://shirleide.dev  
-
----
-
-✨ Sempre construindo. Sempre evoluindo.  
-🚀 Tech • Dados • Disciplina • Constância
+<sub>Shirleide.dev · Engenharia de Software, Arquitetura Full Cycle e IA</sub>
