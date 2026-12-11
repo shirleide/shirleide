@@ -1,57 +1,95 @@
 <div align="center">
 
-# Shirleide da Silva
+<img src="./assets/header.svg" alt="Shirleide da Silva — Full Stack Software Engineer &amp; Tech Creator" width="100%"/>
 
-**Engenheira de Software Full Stack | Arquitetura Full Cycle | IA aplicada à Engenharia**
+**+10 anos vivendo tecnologia**
 
-Tecnologia na prática, da decisão à produção.
+Software • Arquitetura Full Cycle • Dados • IA
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shirleide/)
-[![Instagram](https://img.shields.io/badge/Instagram-%40shirleide.dev-A855F7?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shirleide.dev/)
-[![Site](https://img.shields.io/badge/Site-shirleide.dev-3B1363?style=flat-square)](https://shirleide.dev/)
-[![Linktree](https://img.shields.io/badge/Links-Linktree-43E660?style=flat-square&logo=linktree&logoColor=black)](https://linktr.ee/Shirleide)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-3B1363?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shirleide/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40shirleide.dev-3B1363?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shirleide.dev/)
+[![Linktree](https://img.shields.io/badge/Linktree-Conecte--se-3B1363?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/Shirleide)
 
 </div>
 
 ## Sobre mim
 
-Sou **Shirleide da Silva**, engenheira de software com mais de 10 anos de atuação em tecnologia, experiência em desenvolvimento full stack, APIs, integrações e sistemas corporativos.
+Sou Shirleide da Silva, engenheira de software full stack com mais de 10 anos de atuação em tecnologia. Tenho experiência em desenvolvimento, análise de sistemas, APIs, integrações corporativas, qualidade e evolução de sistemas legados.
 
-Meu foco é conectar **desenvolvimento, arquitetura, qualidade, DevOps e Inteligência Artificial** ao ciclo completo de vida do software: do entendimento do problema às decisões de arquitetura, testes, implantação e evolução.
+Meu foco é conectar desenvolvimento, arquitetura, testes, DevOps e inteligência artificial ao ciclo completo de vida do software. Também sou palestrante, criadora de conteúdo tech e embaixadora da IA Nordeste.
 
-Também compartilho conhecimento por meio de conteúdo técnico, palestras, workshops, comunidades e mentoria. Acredito no uso de IA como apoio à engenharia — com contexto, especificação, validação e pensamento crítico.
+Compartilho conhecimento técnico sobre decisões de engenharia, carreira, eventos e comunidades. Acredito no uso de IA com contexto, especificação, validação e pensamento crítico.
 
-## Tecnologias e áreas de atuação
+## Tecnologias e ferramentas
 
-- **Backend:** Java, Spring Boot, C#/.NET, Node.js, APIs e integrações
-- **Frontend:** Angular, TypeScript, JavaScript, React, HTML e CSS
-- **Dados:** SQL, Oracle, SQL Server, MongoDB, Python e Databricks
-- **Engenharia e operação:** Git, Docker, CI/CD, testes, observabilidade, AWS e Azure
-- **Arquitetura:** System Design, arquitetura de software, contratos, ADRs, arquitetura Full Cycle
-- **IA aplicada:** copilotos, agentes, engenharia de contexto e Spec-Driven Development
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-2A0E4A?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2A0E4A?style=flat-square&logo=springboot&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-2A0E4A?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-2A0E4A?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2A0E4A?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Frontend**
+
+![Angular](https://img.shields.io/badge/Angular-2A0E4A?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2A0E4A?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2A0E4A?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-2A0E4A?style=flat-square&logo=react&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-2A0E4A?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-2A0E4A?style=flat-square)
+
+**Bancos de dados e conhecimentos complementares**
+
+![SQL](https://img.shields.io/badge/SQL-2A0E4A?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle-2A0E4A?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-2A0E4A?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-2A0E4A?style=flat-square&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2A0E4A?style=flat-square&logo=python&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-2A0E4A?style=flat-square&logo=databricks&logoColor=white)
+
+**Engenharia, cloud e operação**
+
+![Git](https://img.shields.io/badge/Git-2A0E4A?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2A0E4A?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2A0E4A?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-2A0E4A?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-2A0E4A?style=flat-square)
+
+## Arquitetura e IA aplicada à Engenharia
+
+System Design • APIs REST • Integração de sistemas • ADRs • Contratos • Testes automatizados • CI/CD • Observabilidade • Agentes de IA • Spec-Driven Development • Engenharia de contexto.
+
+## Projetos e materiais em destaque
+
+| Repositório | Contexto |
+| --- | --- |
+| [DevOps não começa no pipeline](https://github.com/shirleide/devops-nao-comeca-no-pipeline) | Demo didática sobre regras de negócio, testes, contratos e CI/CD — DevOpsDays Recife 2026. |
+| [Vitrine Dev](https://github.com/shirleide/devfest-pe-2026-lab-ia) | Workshop DevFest Recife 2026: React, Node.js, PokéAPI, Gemini e Google Cloud Run. |
+| [Engenharia de Software com IA Aplicada](https://github.com/shirleide/engenharia-de-software-com-ia-aplicada) | Materiais e referências complementares de estudo sobre IA e LLMs. |
 
 ## Formação
 
-- Graduação em **Análise e Desenvolvimento de Sistemas**
-- Pós-graduação em **Engenharia de Software** — concluída
-- Pós-graduação em **Engenharia de Dados** — concluída
-- **MBA em Arquitetura Full Cycle com IA** — em andamento
+- MBA em Arquitetura Full Cycle com Inteligência Artificial — em andamento
+- Pós-graduação em Engenharia de Software — concluída
+- Pós-graduação em Engenharia de Dados — concluída
+- Graduação em Análise e Desenvolvimento de Sistemas
+- Técnico em Informática com ênfase em Programação
 
-## O que compartilho
+## Palestras, eventos e comunidades
 
-- Engenharia de Software e decisões técnicas
-- Arquitetura Full Cycle e System Design
-- Inteligência Artificial aplicada ao desenvolvimento
-- DevOps, CI/CD e qualidade de software
-- Dados, carreira tech e comunidades
-
-## Conecte-se
-
-- **Portfólio e conteúdo:** [shirleide.dev](https://shirleide.dev/)
-- **LinkedIn:** [Shirleide da Silva](https://www.linkedin.com/in/shirleide/)
-- **Instagram:** [@shirleide.dev](https://www.instagram.com/shirleide.dev/)
-- **Central de links:** [linktr.ee/Shirleide](https://linktr.ee/Shirleide)
+- DevFest Recife 2026 — workshop de formulários inteligentes
+- DevOpsDays Recife 2026 — palestra programada para 12/12/2026
+- International Women's Day Recife 2025 — palestra
+- Embaixadora da IA Nordeste
+- Participação em comunidades e iniciativas de inclusão feminina na tecnologia
 
 ---
 
-<sub>Shirleide.dev · Engenharia de Software, Arquitetura Full Cycle e IA</sub>
+<div align="center">
+
+**Shirleide.dev** · Engenharia de Software, Arquitetura Full Cycle e IA
+
+[Instagram](https://www.instagram.com/shirleide.dev/) · [LinkedIn](https://www.linkedin.com/in/shirleide/) · [Central de links](https://linktr.ee/Shirleide)
+
+</div>
