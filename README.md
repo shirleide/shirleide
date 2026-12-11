@@ -14,11 +14,11 @@ Software • Arquitetura Full Cycle • Dados • IA
 
 ## Sobre mim
 
-Sou Shirleide da Silva, engenheira de software full stack com mais de 10 anos de atuação em tecnologia. Tenho experiência em desenvolvimento, análise de sistemas, APIs, integrações corporativas, qualidade e evolução de sistemas legados.
+Sou Shirleide da Silva, engenheira de software full stack e criadora de conteúdo técnico. Iniciei minha carreira em tecnologia em 2016 e atuo com desenvolvimento de aplicações, APIs, integrações corporativas, qualidade e evolução de sistemas legados. Minha experiência com Java começou ainda na Accenture, com Java 8.
 
-Meu foco é conectar desenvolvimento, arquitetura, testes, DevOps e inteligência artificial ao ciclo completo de vida do software. Também sou palestrante, criadora de conteúdo tech e embaixadora da IA Nordeste.
+Desde 2017, participo de comunidades de tecnologia. Em 2020, ministrei minha primeira palestra, na PyLadies Recife, e ampliei minha atuação em voluntariado, produção de conteúdo e iniciativas de inclusão feminina na área.
 
-Compartilho conhecimento técnico sobre decisões de engenharia, carreira, eventos e comunidades. Acredito no uso de IA com contexto, especificação, validação e pensamento crítico.
+Hoje, conecto desenvolvimento, arquitetura, dados, testes, DevOps e inteligência artificial ao ciclo completo de vida do software. Também sou palestrante, mentora voluntária e embaixadora da IA Nordeste. Compartilho conhecimento sobre decisões de engenharia, carreira e o uso de IA com contexto, especificação, validação e pensamento crítico.
 
 ## Tecnologias e ferramentas
 
@@ -66,7 +66,6 @@ System Design • APIs REST • Integração de sistemas • ADRs • Contratos 
 | --- | --- |
 | [DevOps não começa no pipeline](https://github.com/shirleide/devops-nao-comeca-no-pipeline) | Demo didática sobre regras de negócio, testes, contratos e CI/CD — DevOpsDays Recife 2026. |
 | [Vitrine Dev](https://github.com/shirleide/devfest-pe-2026-lab-ia) | Workshop DevFest Recife 2026: React, Node.js, PokéAPI, Gemini e Google Cloud Run. |
-| [Engenharia de Software com IA Aplicada](https://github.com/shirleide/engenharia-de-software-com-ia-aplicada) | Materiais e referências complementares de estudo sobre IA e LLMs. |
 
 ## Formação
 
@@ -76,20 +75,45 @@ System Design • APIs REST • Integração de sistemas • ADRs • Contratos 
 - Graduação em Análise e Desenvolvimento de Sistemas
 - Técnico em Informática com ênfase em Programação
 
-## Palestras, eventos e comunidades
+## Trajetória, palestras e comunidades
 
-- DevFest Recife 2026 — workshop de formulários inteligentes
-- DevOpsDays Recife 2026 — palestra programada para 12/12/2026
-- International Women's Day Recife 2025 — palestra
-- Embaixadora da IA Nordeste
-- Participação em comunidades e iniciativas de inclusão feminina na tecnologia
+| Desde | Marco |
+| --- | --- |
+| 2016 | Início da carreira em tecnologia |
+| 2017 | Primeiro workshop de tecnologia, na UNIT, e início da trajetória em comunidades |
+| 2020 | Primeira palestra, na PyLadies Recife; produção de artigos e atuação em voluntariado |
+| 2026 | Embaixadora da IA Nordeste e criação do quadro Papo Tech com Shir |
+
+### Palestras e workshops selecionados
+
+| Ano | Evento e tema |
+| --- | --- |
+| 2020 | PyLadies Recife — [Você se sente uma fraude? Vem entender o que é síndrome da impostora](https://www.youtube.com/watch?v=nTPNcih6yFs) — minha primeira palestra |
+| 2023 | TDC Connections — [Desafios como mulher na área de TI](https://thedevconf.com/tdc/2023/connections/trilha-carreira-e-mentoria) |
+| 2025 | International Women's Day Recife e Tech Woman Recife — palestras |
+| 2026 | DSE Data Talks — [IA sem piloto automático: carreira e pensamento crítico na era dos copilotos](https://www.instagram.com/p/DcLh6tvRpFp/) |
+| 2026 | DevFest Recife — [Workshop de formulários inteligentes com React, Gemini e Google Cloud](https://github.com/shirleide/devfest-pe-2026-lab-ia) |
+| 2026 | DevOpsDays Recife — [DevOps não começa no pipeline](https://devopsdays.org/events/2026-recife/speakers/shirleide-da-silva/) — programada para 12/12/2026 |
+
+### Comunidades e impacto
+
+Minha trajetória inclui atuação em Women Who Code Recife, InspirAda na Computação, PyLadies Recife, {Reprograma}, Se Candidate, Mulher! e outras iniciativas de incentivo à participação feminina na tecnologia.
+
+Fui reconhecida como **Impulsionada SCM 19** em 2020, atuei como voluntária na Se Candidate, Mulher! e integrei o grupo de embaixadoras da Audaciosa em 2021. Em 2026, atuei como mentora voluntária no Ser Mulher em Tech e sou embaixadora da IA Nordeste.
+
+## Na mídia e produção de conteúdo
+
+- **TV Globo — NE2 (2020):** entrevista sobre a iniciativa de capacitação feminina em tecnologia em parceria com MINAs do Porto Digital e WoMakersCode.
+- **Jornal O POVO:** entrevista sobre empregabilidade feminina e apoio das comunidades na carreira.
+- **TV Globo — Bom Dia PE:** [entrevista sobre maternidade e mercado de trabalho](https://g1.globo.com/pe/pernambuco/bom-dia-pe/video/mulheres-relatam-dificuldade-para-conseguir-emprego-por-causa-da-maternidade-11002012.ghtml).
+- **UOL Universa (2021):** [menção como integrante do grupo de embaixadoras da Audaciosa](https://www.uol.com.br/universa/noticias/redacao/2021/04/26/sou-desenvolvedora-e-criei-rede-social-so-para-mulheres-se-ajudarem.htm).
+- **Artigos desde 2020:** [Quero me destacar na área de TI, por onde começar?](https://pt.linkedin.com/pulse/quero-me-destacar-na-%C3%A1rea-de-ti-por-onde-come%C3%A7ar-ferreira-da-silva)
+- **Papo Tech com Shir (2026):** quadro de entrevistas e cobertura de eventos de tecnologia no [@shirleide.dev](https://www.instagram.com/shirleide.dev/).
 
 ---
 
 <div align="center">
 
-**Shirleide.dev** · Engenharia de Software, Arquitetura Full Cycle e IA
-
-[Instagram](https://www.instagram.com/shirleide.dev/) · [LinkedIn](https://www.linkedin.com/in/shirleide/) · [Central de links](https://linktr.ee/Shirleide)
+**Shirleide.dev** · Software • Arquitetura Full Cycle • Dados • IA
 
 </div>
