@@ -64,7 +64,7 @@ System Design • APIs REST • Integração de sistemas • ADRs • Contratos 
 
 | Repositório | Contexto |
 | --- | --- |
-| [DevOps não começa no pipeline](https://github.com/shirleide/devops-nao-comeca-no-pipeline) | Demo didática sobre regras de negócio, testes, contratos e CI/CD — DevOpsDays Recife 2026. |
+| [DevOps não começa no pipeline](https://github.com/shirleide/devticket-devops-demo) | Demo didática sobre regras de negócio, testes, contratos e CI/CD — DevOpsDays Recife 2026. |
 | [Vitrine Dev](https://github.com/shirleide/devfest-pe-2026-lab-ia) | Workshop DevFest Recife 2026: React, Node.js, PokéAPI, Gemini e Google Cloud Run. |
 
 ## Formação
