@@ -90,11 +90,11 @@ System Design • APIs REST • Integração de sistemas • ADRs • Contratos 
 | --- | --- |
 | 2020 | PyLadies Recife — Você se sente uma fraude? Vem entender o que é síndrome da impostora — minha primeira palestra |
 | 2023 | TDC Connections — [Desafios como mulher na área de TI](https://thedevconf.com/tdc/2023/connections/trilha-carreira-e-mentoria) |
-| 22/03/2023 | TDC Connections — Coordenação da [trilha Web e Front-End](https://thedevconf.com/tdc/2023/connections/) |
+| 2023 | TDC Connections — Coordenação da [trilha Web e Front-End](https://thedevconf.com/tdc/2023/connections/) |
 | 2025 | International Women's Day Recife — palestra |
 | 2026 | DSE Data Talks — [IA sem piloto automático: carreira e pensamento crítico na era dos copilotos](https://www.instagram.com/p/DcLh6tvRpFp/) |
 | 2026 | DevFest Recife — [Workshop de formulários inteligentes com React, Gemini e Google Cloud](https://github.com/shirleide/devfest-pe-2026-lab-ia) |
-| 2026 | DevOpsDays Recife — [DevOps não começa no pipeline](https://devopsdays.org/events/2026-recife/speakers/shirleide-da-silva/) — 12/12/2026 |
+| 2026 | DevOpsDays Recife — [DevOps não começa no pipeline](https://devopsdays.org/events/2026-recife/speakers/shirleide-da-silva/) |
 
 ### Comunidades e impacto
 
