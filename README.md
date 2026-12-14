@@ -16,7 +16,7 @@ Software • Arquitetura Full Cycle • Dados • IA
 
 Sou Shirleide da Silva, engenheira de software full stack na CI&T e criadora de conteúdo técnico. Comecei minha carreira em tecnologia em 2016 como estagiária na URB Recife. Hoje, atuo com desenvolvimento de aplicações, APIs, integrações corporativas, qualidade e evolução de sistemas legados. Minha experiência com Java começou ainda na Accenture, com Java 8.
 
-Comecei a frequentar eventos de tecnologia em 2017 e dei minha primeira palestra na PyLadies Recife em 2020. No The Developer’s Conference (TDC), fui palestrante em 2023 e, mais tarde, coordenadora de trilha. Como vice-líder da InspirAda na Computação, representei a comunidade nas edições de 2025 e 2026 do Tech Woman Recife.
+Comecei a frequentar eventos de tecnologia em 2017 e dei minha primeira palestra na PyLadies Recife em 2020. No The Developer’s Conference (TDC), em 2023, palestrei na trilha Carreira e Mentoria e coordenei a trilha Web e Front-End. Como vice-líder da InspirAda na Computação, representei a comunidade nas edições de 2025 e 2026 do Tech Woman Recife.
 
 Hoje, conecto desenvolvimento, arquitetura, dados, testes, DevOps e inteligência artificial ao ciclo completo de vida do software. Também sou palestrante, mentora voluntária e embaixadora da IA Nordeste. Compartilho conhecimento sobre decisões de engenharia, carreira e o uso de IA com contexto, especificação, validação e pensamento crítico.
 
@@ -90,6 +90,7 @@ System Design • APIs REST • Integração de sistemas • ADRs • Contratos 
 | --- | --- |
 | 2020 | PyLadies Recife — Você se sente uma fraude? Vem entender o que é síndrome da impostora — minha primeira palestra |
 | 2023 | TDC Connections — [Desafios como mulher na área de TI](https://thedevconf.com/tdc/2023/connections/trilha-carreira-e-mentoria) |
+| 22/03/2023 | TDC Connections — Coordenação da [trilha Web e Front-End](https://thedevconf.com/tdc/2023/connections/) |
 | 2025 | International Women's Day Recife — palestra |
 | 2026 | DSE Data Talks — [IA sem piloto automático: carreira e pensamento crítico na era dos copilotos](https://www.instagram.com/p/DcLh6tvRpFp/) |
 | 2026 | DevFest Recife — [Workshop de formulários inteligentes com React, Gemini e Google Cloud](https://github.com/shirleide/devfest-pe-2026-lab-ia) |
