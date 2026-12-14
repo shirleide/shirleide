@@ -14,7 +14,7 @@ Software • Arquitetura Full Cycle • Dados • IA
 
 ## Sobre mim
 
-Sou Shirleide da Silva, engenheira de software full stack e criadora de conteúdo técnico. Iniciei minha carreira em tecnologia em 2016 e atuo com desenvolvimento de aplicações, APIs, integrações corporativas, qualidade e evolução de sistemas legados. Minha experiência com Java começou ainda na Accenture, com Java 8.
+Sou Shirleide da Silva, engenheira de software full stack na CI&T e criadora de conteúdo técnico. Iniciei minha carreira em tecnologia em 2016 e atuo com desenvolvimento de aplicações, APIs, integrações corporativas, qualidade e evolução de sistemas legados. Minha experiência com Java começou ainda na Accenture, com Java 8.
 
 Comecei a frequentar eventos de tecnologia em 2017 e dei minha primeira palestra na PyLadies Recife em 2020. No The Developer’s Conference (TDC), fui palestrante em 2023 e, mais tarde, coordenadora de trilha. Como vice-líder da InspirAda na Computação, representei a comunidade nas edições de 2025 e 2026 do Tech Woman Recife.
 
