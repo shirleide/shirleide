@@ -26,7 +26,7 @@ Hoje, conecto desenvolvimento, arquitetura, dados, testes, DevOps e inteligênci
 
 ![Java](https://img.shields.io/badge/Java-2A0E4A?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-2A0E4A?style=flat-square&logo=springboot&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-2A0E4A?style=flat-square)
+![C#](assets/tech/csharp.svg)
 ![.NET](https://img.shields.io/badge/.NET-2A0E4A?style=flat-square&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-2A0E4A?style=flat-square&logo=nodedotjs&logoColor=white)
 
@@ -37,13 +37,13 @@ Hoje, conecto desenvolvimento, arquitetura, dados, testes, DevOps e inteligênci
 ![JavaScript](https://img.shields.io/badge/JavaScript-2A0E4A?style=flat-square&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-2A0E4A?style=flat-square&logo=react&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-2A0E4A?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-2A0E4A?style=flat-square)
+![CSS](assets/tech/css.svg)
 
 **Bancos de dados e conhecimentos complementares**
 
-![SQL](https://img.shields.io/badge/SQL-2A0E4A?style=flat-square)
-![Oracle](https://img.shields.io/badge/Oracle-2A0E4A?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-2A0E4A?style=flat-square)
+![SQL](assets/tech/sql.svg)
+![Oracle](assets/tech/oracle.svg)
+![SQL Server](assets/tech/sqlserver.svg)
 ![MongoDB](https://img.shields.io/badge/MongoDB-2A0E4A?style=flat-square&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-2A0E4A?style=flat-square&logo=python&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-2A0E4A?style=flat-square&logo=databricks&logoColor=white)
@@ -53,8 +53,8 @@ Hoje, conecto desenvolvimento, arquitetura, dados, testes, DevOps e inteligênci
 ![Git](https://img.shields.io/badge/Git-2A0E4A?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2A0E4A?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2A0E4A?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-2A0E4A?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-2A0E4A?style=flat-square)
+![AWS](assets/tech/aws.svg)
+![Azure](assets/tech/azure.svg)
 
 ## Arquitetura e IA aplicada à Engenharia
 

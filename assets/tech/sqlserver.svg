@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="20" role="img" aria-label="SQL Server">
+  <title>SQL Server</title>
+  <rect width="100%" height="20" fill="#2A0E4A"/>
+  <g transform="translate(5 3) scale(.875)" fill="none" stroke="white" stroke-width="1.3"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z" fill="white" stroke="none"/></g>
+  <text x="55" y="14" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle" fill="white">SQL Server</text>
+</svg>
