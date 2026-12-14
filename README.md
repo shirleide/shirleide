@@ -16,7 +16,7 @@ Software • Arquitetura Full Cycle • Dados • IA
 
 Sou Shirleide da Silva, engenheira de software full stack e criadora de conteúdo técnico. Iniciei minha carreira em tecnologia em 2016 e atuo com desenvolvimento de aplicações, APIs, integrações corporativas, qualidade e evolução de sistemas legados. Minha experiência com Java começou ainda na Accenture, com Java 8.
 
-Comecei a frequentar eventos de tecnologia em 2017 e dei minha primeira palestra na PyLadies Recife em 2020. No The Developer’s Conference (TDC), fui palestrante em 2023 e, mais tarde, coordenadora de trilha. Em 2025 e 2026, atuei como vice-líder da comunidade Tech Woman Recife.
+Comecei a frequentar eventos de tecnologia em 2017 e dei minha primeira palestra na PyLadies Recife em 2020. No The Developer’s Conference (TDC), fui palestrante em 2023 e, mais tarde, coordenadora de trilha. Também atuei como representante da InspirAda na Computação.
 
 Hoje, conecto desenvolvimento, arquitetura, dados, testes, DevOps e inteligência artificial ao ciclo completo de vida do software. Também sou palestrante, mentora voluntária e embaixadora da IA Nordeste. Compartilho conhecimento sobre decisões de engenharia, carreira e o uso de IA com contexto, especificação, validação e pensamento crítico.
 
