@@ -105,7 +105,7 @@ Fui reconhecida como **Impulsionada SCM 19** em 2020, atuei como voluntária na 
 ## Na mídia e produção de conteúdo
 
 - **TV Globo — NE2 (2020):** entrevista sobre a iniciativa de capacitação feminina em tecnologia em parceria com MINAs do Porto Digital e WoMakersCode.
-- **Jornal O POVO:** entrevista sobre empregabilidade feminina e apoio das comunidades na carreira.
+- **Jornal O POVO (2020):** entrevista sobre empregabilidade feminina e apoio das comunidades na carreira.
 - **TV Globo — Bom Dia PE:** [entrevista sobre maternidade e mercado de trabalho](https://g1.globo.com/pe/pernambuco/bom-dia-pe/video/mulheres-relatam-dificuldade-para-conseguir-emprego-por-causa-da-maternidade-11002012.ghtml).
 - **UOL Universa (2021):** [menção como integrante do grupo de embaixadoras da Audaciosa](https://www.uol.com.br/universa/noticias/redacao/2021/04/26/sou-desenvolvedora-e-criei-rede-social-so-para-mulheres-se-ajudarem.htm).
 - **Artigos desde 2020:** [Quero me destacar na área de TI, por onde começar?](https://pt.linkedin.com/pulse/quero-me-destacar-na-%C3%A1rea-de-ti-por-onde-come%C3%A7ar-ferreira-da-silva)
